@@ -52,8 +52,7 @@ void tim4_prescaler_set(const unsigned char value)
 
 void tim4_interrupt(const unsigned char value)
 {
-    TIM4->IER = value;
-    
+    TIM4->IER = value&0x01U;    
 }
 
 #endif /* STM8S103F3P6_HAL */
