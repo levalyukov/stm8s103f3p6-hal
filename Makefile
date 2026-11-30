@@ -20,7 +20,7 @@ CHECKF		+= --addon=misra.py --enable=all --inline-suppr
 
 .PHONY : build flash syntax format clear misra
 
-all : build ${HEX} flash
+all : clear build ${HEX} flash
 
 ${DIR} :
 	@mkdir -p $@
